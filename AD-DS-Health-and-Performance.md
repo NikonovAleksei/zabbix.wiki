@@ -1,5 +1,3 @@
-# AD DS Health and Performance
-## Overview
 Performance counters
 * DRA Inbound Bytes Total/Sec
 * DRA Inbound Object Updates Remaining in Packet
