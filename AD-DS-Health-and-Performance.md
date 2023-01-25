@@ -18,14 +18,16 @@ Events
 * Directory Service (Error, Warning)
 * DNS Server (Error, Warning)
 
-Service
+Services
 * Distributed File System
 * DNS Server
 * DNS Client
 * DFS Replication
-Intersite Messaging
-Kerberos Key Distribution Center
-Server
-Workstation
-Netlogon
-Remote Procedure Call (RPC)
+* Intersite Messaging
+* Kerberos Key Distribution Center
+* Server
+* Workstation
+* Netlogon
+* Remote Procedure Call (RPC)
+* Security Accounts Manager
+* Windows Time
