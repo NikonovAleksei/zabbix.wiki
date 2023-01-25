@@ -11,12 +11,21 @@ Performance counters
 * LDAP Active Threads
 * LDAP Writes/Sec
 * NTLM Authentications
+
 Events
 * Active Directory Web Service (Error, Warning)
 * DFS Replication (Error, Warning)
 * Directory Service (Error, Warning)
 * DNS Server (Error, Warning)
+
 Service
-* Distributed File System Enables
+* Distributed File System
 * DNS Server
+* DNS Client
 * DFS Replication
+Intersite Messaging
+Kerberos Key Distribution Center
+Server
+Workstation
+Netlogon
+Remote Procedure Call (RPC)
