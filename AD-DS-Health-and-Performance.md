@@ -1,3 +1,7 @@
+Template based on MS documents
+* Troubleshooting Active Directory Domain Services performance
+* Capacity Planning for Active Directory Domain Services
+
 Performance counters
 * I/O Database Reads/sec
 * I/O Database Reads Average Latency
