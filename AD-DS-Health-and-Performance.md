@@ -1,28 +1,45 @@
 Performance counters
-* DRA Inbound Bytes Total/Sec
+* I/O Database Reads/sec
+* I/O Database Reads Average Latency
+* I/O Log Writes/sec
+* I/O Log Writes Average Latency
+* DFS Replicated Folders (Conflict Space In Use)
+* DFS Replicated Folders (RDC Bytes Received)
+* DFS Replicated Folders (Size of Files Received)
+* DFS Replicated Folders (Total Files Received)
+* DNS Total Query Received/sec
+* DNS Total Response Sent/sec
+* DNS UDP Query Received/sec
+* DNS UDP Response Sent/sec
+* Netlogon Average Semaphore Hold Time
+* Netlogon Semaphore Acquires
+* Netlogon Semaphore Timeouts
+* DRA Inbound Bytes Total/sec
 * DRA Inbound Object Updates Remaining in Packet
-* DRA Outbound Bytes Total/Sec
+* DRA Outbound Bytes Total/sec
 * DRA Pending Replication Synchronizations
-* Kerberos Authentications/Sec
-* LDAP Bind Time
-* LDAP Client Sessions
-* LDAP Searches/Sec
-* LDAP Successful Binds/Sec
 * LDAP Active Threads
-* LDAP Writes/Sec
+* LDAP Client Sessions
+* LDAP New Connections/sec
+* LDAP New SSL Connections/sec
+* LDAP Searches/sec
+* LDAP Writes/sec
+* LSASS Processor Time
+* Kerberos Authentications
 * NTLM Authentications
 
 Events
-* Active Directory Web Service (Error, Warning)
-* DFS Replication (Error, Warning)
-* Directory Service (Error, Warning)
-* DNS Server (Error, Warning)
+* Active Directory Web Services Events
+* DFS Replication Events
+* Directory Service Events
+* DNS Server Events
+* LogFile (Netlogon)
+* NETLOGON Events
 
 Services
-* Distributed File System
+* DFS Replication
 * DNS Server
 * DNS Client
-* DFS Replication
 * Intersite Messaging
 * Kerberos Key Distribution Center
 * Server
@@ -31,3 +48,8 @@ Services
 * Remote Procedure Call (RPC)
 * Security Accounts Manager
 * Windows Time
+
+Storages
+* Database Size
+* Log File Size
+* SYSVOL Size
