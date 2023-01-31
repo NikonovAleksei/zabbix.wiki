@@ -57,3 +57,5 @@ Storages
 * Database Size
 * Log File Size
 * SYSVOL Size
+
+Tested on Windows servers 2012R2 2016
