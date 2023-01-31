@@ -1,7 +1,7 @@
-Template based on MS document
+## Template based on MS document
 * Best Practices for Securing Active Directory
 
-Events
+### Events
 * A monitored security event pattern has occurred.
 * A replay attack was detected. May be a harmless false positive due to misconfiguration error.
 * System audit policy was changed.
