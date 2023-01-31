@@ -1,4 +1,5 @@
-Template based on MS document "Best Practices for Securing Active Directory
+Template based on MS document
+Best Practices for Securing Active Directory
 
 Events
 * A monitored security event pattern has occurred.
