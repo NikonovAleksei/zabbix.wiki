@@ -1,8 +1,8 @@
-Template based on MS documents
+## Template based on MS documents
 * Troubleshooting Active Directory Domain Services performance
 * Capacity Planning for Active Directory Domain Services
 
-Performance counters
+### Performance counters
 * I/O Database Reads/sec
 * I/O Database Reads Average Latency
 * I/O Log Writes/sec
@@ -32,7 +32,7 @@ Performance counters
 * Kerberos Authentications
 * NTLM Authentications
 
-Events
+### Events
 * Active Directory Web Services Events
 * DFS Replication Events
 * Directory Service Events
@@ -40,7 +40,7 @@ Events
 * LogFile (Netlogon)
 * NETLOGON Events
 
-Services
+### Services
 * DFS Replication
 * DNS Server
 * DNS Client
@@ -53,9 +53,9 @@ Services
 * Security Accounts Manager
 * Windows Time
 
-Storages
+### Storages
 * Database Size
 * Log File Size
 * SYSVOL Size
 
-Tested on Windows servers 2012R2 2016
+_Tested on Windows servers 2012R2 2016_
