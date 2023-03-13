@@ -31,10 +31,6 @@
 * LSASS Processor Time
 * Kerberos Authentications
 * NTLM Authentications
-* DFS Replicated Folders (Conflict Space In Use)
-* DFS Replicated Folders (RDC Bytes Received)
-* DFS Replicated Folders (Size of Files Received)
-* DFS Replicated Folders (Total Files Received)
 
 ### Events
 * Active Directory Web Services Events
