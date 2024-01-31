@@ -12,7 +12,7 @@ Active Directory Monitoring and Attack Detection:
 Template based on MS document 
 - Best Practices for Securing Active Directory
 
-# AD CS Health and Monitoring v 1.00
+# AD CS Health and Monitoring v 1.10
 Active Directory Certification Services Health and Monitoring
 
 Template based on MS documents
@@ -20,5 +20,8 @@ Template based on MS documents
 
 # AD DS Security Audit
 
-# RDS
-
+# RDS v1.00
+- Template Windows RDS Broker
+- Template Windows RDS Gateway
+- Template Windows RDS Licensing
+- Template Windows RDS Session
