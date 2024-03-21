@@ -12,7 +12,7 @@ Active Directory Monitoring and Attack Detection:
 Template based on MS document 
 - Best Practices for Securing Active Directory
 
-# AD CS Health and Monitoring v 1.10
+# AD CS Health and Monitoring v 1.11
 Active Directory Certification Services Health and Monitoring
 
 Template based on MS documents
