@@ -2,7 +2,10 @@
 * Securing Public Key Infrastructure (PKI)
 
 ### Performance counters
-
+* Requests/sec
+* Failed Requests/sec
+* Pending Requests/sec
+* Retrievals/sec
 
 ### Events
 * A certificate request extension changed.
@@ -27,5 +30,8 @@
 
 ### Services
 * Certificate Service
+
+### Storage
+* Database Size
 
 _Tested on Windows servers 2012R2 2016_
