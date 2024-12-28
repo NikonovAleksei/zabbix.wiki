@@ -1,4 +1,4 @@
-# AD DS Health and Performance v 2.02
+# AD DS Health and Performance v 2.06
 Active Directory Health and Performance:
 
 The folder contains zabbix template for Active Directory and based on MS documents:
