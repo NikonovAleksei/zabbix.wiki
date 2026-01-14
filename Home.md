@@ -1,5 +1,9 @@
-# AD DS Health and Performance v 2.02
-Active Directory Health and Performance:
+# AD DS Health and Performance v 2.12
+This template provides comprehensive health, performance, and availability monitoring for Microsoft Active Directory Domain Services (AD DS) and related DNS components.
+
+It is designed to detect service degradation, replication issues, authentication latency, resource exhaustion, and configuration anomalies that directly impact domain stability and authentication reliability.
+
+The template combines performance counters, service checks, and state-based logic to deliver both real-time alerts and trend-based early warning signals, making it suitable for production enterprise environments.
 
 The folder contains zabbix template for Active Directory and based on MS documents:
 - Troubleshooting Active Directory Domain Services performance
@@ -7,15 +11,21 @@ The folder contains zabbix template for Active Directory and based on MS documen
 - How to do performance tuning for NTLM authentication by using the MaxConcurrentApi setting
 
 # AD DS Monitoring and Attack Detection v 2.00
-Active Directory Monitoring and Attack Detection:
+This template provides comprehensive monitoring and attack detection for Microsoft Active Directory Domain Services (AD DS).
 
-Template based on MS document 
+It focuses on security-relevant events, directory service health, and domain controller availability, allowing early detection of misconfigurations, replication issues, and common attack techniques targeting AD environments.
+
+Template based on MS documents: 
 - Best Practices for Securing Active Directory
 
 # AD CS Health and Monitoring v 1.11
-Active Directory Certification Services Health and Monitoring
+This template monitors the health, availability, and performance of Active Directory Certificate Services (AD CS) on Windows hosts.
 
-Template based on MS documents
+It provides visibility into Certification Authority service status, certificate request processing, database health, and critical AD CS–related events.
+
+The template is intended to detect service outages, certificate issuance failures, performance degradation, and security-relevant conditions affecting PKI infrastructure.
+
+Template based on MS documents:
 - Securing Public Key Infrastructure (PKI)
 
 # AD DS Security Audit
